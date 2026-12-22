@@ -198,7 +198,7 @@ See [`CHANGELOG.md`](CHANGELOG.md).
 
 This project is a Python port of the C# [`Optional`](https://github.com/nlkl/Optional)
 library by Nils Lück, distributed under the MIT License. The original copyright
-notice is preserved in [`LICENSE`](LICENSE).
+notice is preserved in [`NOTICE`](NOTICE).
 
 ## License
 
